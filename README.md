@@ -1,7 +1,8 @@
 # 🔨 Secret Auction 
 
 
-![Uploading Screenshot 2026-12-05 195103.png…]()
+<img width="577" height="411" alt="Screenshot 2026-12-05 195103" src="https://github.com/user-attachments/assets/8ca98fae-aa82-48fa-a7b8-3ae902b1c82b" />
+
 
 
 A blind-bidding auction web application built with **Django** as part of my **60-Day Unique Python Projects Challenge**. Multiple participants place secret bids without seeing prior amounts, and the app declares the highest bidder once bidding closes.
